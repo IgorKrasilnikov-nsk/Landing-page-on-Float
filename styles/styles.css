@@ -1,0 +1,374 @@
+@font-face {
+	font-family: Socialico;
+	src: url("../fonts/Socialico.ttf");
+}
+html,
+body {
+    min-height: 100%;
+}
+body {
+    margin: 0;
+    background: #ccc;
+    font-family: Arial, sans-serif;
+}
+h1,
+ul {
+    margin: 0;
+}
+.container {
+    width: 1280px;
+    margin: 0 auto;
+}
+.productName {
+    background: #445161;
+    padding: 50px;
+    overflow: auto;
+}
+.producLeftBlock {
+    float: left;
+    width: 55%;
+}
+.productImg {
+    float: right;
+}
+.productHeader {
+    font-size: 60px;
+    color: #ffffff;
+    text-shadow: 0 4px 0 rgba(0, 0, 0, 0.3);
+    font-weight: 400;
+}
+.productList {
+    font-size: 20px;
+    line-height: 30px;
+    list-style: inside url("../images/check_icon.png");
+    color: #ffffff;
+    text-shadow: 0 4px 0 rgba(0, 0, 0, 0.3);
+    padding-left: 0;
+    margin-top: 20px;
+}
+.about {
+    padding: 50px;
+}
+.about:after {
+    content: ".";
+    display: block;
+    clear: both;
+    visibility: hidden;
+    height: 0; 
+}
+.aboutImg{
+    float: right;
+}
+.aboutHeader, .aboutText1, .aboutText2 {
+    float: left;
+    width: 60%;
+}
+.aboutHeader {
+    color: #445161;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 0 0 40px;
+}
+.aboutText1, .aboutText2 {
+    color: #445161;
+    font-size: 16px;
+    line-height: 25px;
+}
+.aboutText2 {
+    margin-top: 40px;
+}
+.dignity {
+    background: #f5f5f5;
+    padding: 50px;
+    overflow: auto;
+}
+.dignityHeader {
+    color: #445161;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 0 0 40px;
+    text-align: center;
+}
+.dignityList {
+  color: #445161;
+  font-size: 16px;
+  line-height: 24px;
+  list-style: none;
+  padding-left: 0;
+}
+.dignityList li {
+    float: left;
+    width: calc(50% - 8px);
+    background: url("../images/plus_icon.gif") no-repeat left 5px;
+    padding-left: 40px;
+    box-sizing: border-box;
+    text-align: justify;
+}
+.dignityList li:nth-child(odd) {
+  margin-right: 8px;
+}
+.dignityList li:nth-child(even) {
+  margin-left: 8px;
+}
+.dignityList li:nth-child(n+3) {
+  margin-top: 40px;
+}
+.screenshot {
+    padding: 50px;
+    overflow: auto;
+}
+.screenshotHeader {
+    color: #445161;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 0 0 40px;
+    text-align: center;
+}
+.screenshotBlock {
+  color: #445161;
+  float: left;
+  width: calc(50% - 8px);
+}
+.screenshotBlockImg {
+    float: left;
+    margin-right: 15px;
+}
+.screenshotBlockHeader {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 30px;
+    margin: 0;
+}
+.screenshotBlockText {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: justify;
+}
+.screenshotBlock:nth-of-type(odd) {
+  margin-left: 8px;
+}
+.screenshotBlock:nth-of-type(even) {
+  margin-left: 8px;
+}
+.screenshotBlock:nth-of-type(n+3) {
+   margin-top: 30px;
+}
+.reviews {
+    background: #f5f5f5;
+    padding: 50px;
+    overflow: auto;
+}
+.reviewsHeader {
+    color: #445161;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 0 0 40px;
+    text-align: center;
+}
+.reviewsBlock {
+  color: #445161;
+  float: left;
+  width: calc(50% - 8px);
+}
+.reviewsBlock:nth-of-type(odd) {
+  margin-left: 8px;
+}
+.reviewsBlock:nth-of-type(even) {
+  margin-left: 8px;
+}
+.reviewsBlock:nth-of-type(n+3) {
+   margin-top: 20px;
+}
+.reviewsBlockImg {
+    float: left;
+    border-radius: 50%;
+}
+.reviewsBlockText {
+    float: right;
+    position: relative;
+    width: 80%;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 18px;
+    background: #ebebeb;
+    padding: 16px;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+.reviewsBlockText::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: -10px;
+    top: 27px;
+    background: #ebebeb;
+    transform: rotate(45deg);
+}
+.reviewsBlockTextAutor {
+    font-size: 14px;
+}
+.buy {
+    padding: 50px;
+}
+.buyHeader {
+    color: #445161;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 0 0 40px;
+    text-align: center;
+}
+.buyBlock {
+    overflow: auto;
+    width: 980px;
+    margin: 0 auto;
+}
+.buyBlockСolumn {
+    width: 300px;
+    border: 2px solid #445161;
+    background: #445161;
+    border-radius: 4px;
+    float: left;
+    box-sizing: border-box;
+}
+.buyBlockСolumn:nth-of-type(odd) {
+  margin-left: 20px;
+}
+.buyBlockСolumn:nth-of-type(even) {
+  margin-left: 20px;
+  margin-top: 96px;
+}
+.buyBlockСolumn:nth-of-type(n+3) {
+  margin-right: 20px;
+}
+.buyBlockСolumn:first-child {
+  margin-top: 192px;
+}
+.buyBlockСolumnHeader {
+    font-size: 24px;
+    font-weight: 400;
+    color: #ffffff;
+    padding: 17px;
+    box-sizing: border-box;
+    text-align: center;
+    margin: 0;
+}
+.buyBlockСolumnPrice {
+    text-align: center;
+    padding: 20px;
+    color: #445161;
+    background: #ffffff;
+    font-size: 40px;
+}
+.buyBlockСolumnText {
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 24px;
+    padding: 20px;
+}
+.buyBlockСolumnBtn {
+    text-transform: uppercase;
+    text-decoration: none;
+    background: #ffffff;
+    color: #445161;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 14px;
+    display: block;
+    text-align: center;
+    border-radius: 4px;
+    margin: 20px;
+}
+footer {
+    padding: 50px;
+    background: #445161;
+}
+.contactsHeader {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 400;
+    margin: 0 0 40px;
+    text-align: center;
+}
+.contactsBlock {
+    width: 785px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+form {
+    float: left;
+}
+form input[type="text"],
+form textarea {
+  display: block;
+  width: 500px;
+  border-radius: 5px;
+  border: none;
+  margin-bottom: 25px;
+  padding: 7px 5px;
+  box-sizing: border-box;
+  color: #445161;
+  font-size: 16px;
+  line-height: 24px;
+  outline: none;
+} 
+form textarea {
+  font-family: inherit;
+  min-height: 170px;
+}
+form input[type="submit"] {
+  border-radius: 5px;
+  background-color: #ffffff;
+  width: 140px;
+  height: 40px;
+  color: #445161;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  border: none;
+  display: block;
+  margin: 0 auto;
+  cursor: pointer;
+  outline: none;
+}
+.contactsList {
+    float: right;
+}
+.contactsList > div:not(.socialIcons) {
+  margin-bottom: 15px;
+}
+.skype, .icq,
+.email, .phone {
+  color: #ffffff;
+  padding-left: 30px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+}
+.skype {
+  background: url("../images/skype_icon.png") no-repeat left center;
+}
+.icq {
+  background: url("../images/icq_icon.png") no-repeat left center;
+}
+.email {
+  background: url("../images/email_icon.png") no-repeat left center;
+}
+.phone {
+  background: url("../images/phone_icon.png") no-repeat left center;
+}
+.socialIcons {
+  font-family: SocialIco, sans-serif;
+  color: #ffffff;
+  font-size: 60px;
+  line-height: 44px;
+}
+.copyright {
+    height: 30px;
+    background: #f5f5f5;
+    color: #445161;
+    font-size: 12px;
+    font-weight: 400;
+    text-align: center;
+    line-height: 30px;
+}
